@@ -177,12 +177,6 @@ DHANUSH/
 
 This is a proposed structure; folders and modules will be added when their implementations are ready. Dataset files should not be committed until their licence and repository storage suitability have been checked.
 
-## 12. Team
 
-DHANUSH is being developed by a six-member team.
-
-Team member names and responsibilities will be added here once the final allocation is confirmed.
-
----
 
 **Note:** This repository is under active development. Architecture, datasets, training settings, and results may be updated as experiments progress.
